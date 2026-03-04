@@ -1,0 +1,2800 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<cpe:ConcursoPublicoEfetivo xmlns:cpe="http://www.tce.sp.gov.br/audesp/xml/concursopublicoefetivo" xmlns:lcl="http://www.tce.sp.gov.br/audesp/xml/listaclassificacao" xmlns:gen="http://www.tce.sp.gov.br/audesp/xml/generico" xmlns:ap="http://www.tce.sp.gov.br/audesp/xml/atospessoal">
+  <cpe:Descritor/>
+  <cpe:IdentificacaoConcursoPublicoEfetivo/>
+  <cpe:DadosConcursoPublicoEfetivo>
+    <cpe:pctVagasEspeciaisAfro>20.00</cpe:pctVagasEspeciaisAfro>
+    <cpe:pctVagasEspeciaisDef>5.00</cpe:pctVagasEspeciaisDef>
+    <cpe:codigoFatorArredondamento>1</cpe:codigoFatorArredondamento>
+    <cpe:prazoValidadeInicial>P2Y</cpe:prazoValidadeInicial>
+  </cpe:DadosConcursoPublicoEfetivo>
+  <cpe:ListaCargos>
+    <cpe:Cargo>
+      <cpe:CargoEdital>PROFESSOR</cpe:CargoEdital>
+      <cpe:permiteAtribPontoTitulo>1</cpe:permiteAtribPontoTitulo>
+      <cpe:numVagasCargoFuncao>50</cpe:numVagasCargoFuncao>
+    </cpe:Cargo>
+    <cpe:Cargo>
+      <cpe:CargoEdital>nan</cpe:CargoEdital>
+      <cpe:permiteAtribPontoTitulo>1</cpe:permiteAtribPontoTitulo>
+      <cpe:numVagasCargoFuncao>50</cpe:numVagasCargoFuncao>
+    </cpe:Cargo>
+  </cpe:ListaCargos>
+  <cpe:Classificacao>
+    <lcl:DadosClassificacao>
+      <lcl:CargoFuncaoEdital>PROFESSOR</lcl:CargoFuncaoEdital>
+      <lcl:dataAtoHomologacaoConcurso>2026-02-25</lcl:dataAtoHomologacaoConcurso>
+      <lcl:dataValidadeInicial>2026-02-25</lcl:dataValidadeInicial>
+      <lcl:cpfResponsavelHomologacao>30616412894</lcl:cpfResponsavelHomologacao>
+      <lcl:codigoCargoResponsavelHomologacao>500</lcl:codigoCargoResponsavelHomologacao>
+    </lcl:DadosClassificacao>
+    <lcl:Classificados>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44832407813</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GIOVANA DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>1</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45405986860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MURILO DE CARVALHO PINTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>2</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15589149860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELISANGELA GONÇALVES DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>3</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32064688846</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SARA BARROS NOGUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>4</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27238305860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA IZABEL BARROS NASCIMETO E CALDEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>5</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36904342897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FERNANDA CRISTINA PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>6</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30311036880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABIANA PRATES LEITE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>7</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44267485852</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANGÉLICA MARIA DA SILVA JOSÉ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>8</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27156674854</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIANE APARECIDA MOREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>9</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41835402836</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BARBARA CRISTIAN SOUZA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>10</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37950349816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANNA TERESA DE ASSIS TELES PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>11</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>85965049668</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VANIA FERNANDES GARCIA ITA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>12</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28910531843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDERSON FERREIRA LEITE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>13</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29806117867</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABIO DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>14</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34042880843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LIA SEHN</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>15</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46439895800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TAMIRIS LORRAINE DE ARAUJO VAZ DE LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>16</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25223098897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>URSULA MAURA VÓROS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>17</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22818933838</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MICHELLE ROMÃO DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>18</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>1</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41888059869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BIANCA ARAGÃO DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>1</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35885515816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LEONARDO SANTOS CALDAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>2</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28637975810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>WALESKA CARVALHEIRO DEL NERI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>3</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23109978890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GEOVANA RAQUEL TRAVASIO ROQUE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>4</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30319449840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUANA PEREIRA MOTT</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>5</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35683441811</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MAYRA ROCHA ROMÃO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>6</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>07437108607</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JONELSON CHARLOS GONZAGA RIBEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>7</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27557724844</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE DE MIRANDA MENDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>8</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37868908890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HENRIQUE MOTA BOMFIM</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>9</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36544352896</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MILENE RIBEIRO RODRIGUES DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>10</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17302824827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÔNICA ALVES DE OLIVEIRA ALIBERTI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>11</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44099396886</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LARISSA VICTORIA BARBOSA DO NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>12</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42189431840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GRAZIELE FERREIRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>13</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26446140827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANAÍNA SOUZA E SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>14</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36233906822</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SHELMA CARDOSO FERREIRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>15</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46051033840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLAINE SAMPAIO MARCONDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>16</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40190756896</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GABRIELA CRISTINA DE OLIVEIRA MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>17</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>09477081469</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDREA CARLA SIQUEIRA ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>18</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32171324830</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIANE APARECIDA DE MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>19</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39738797888</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GUILHERME HENRIQUE CARDOSO DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>20</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30880711817</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SARA SALLES MICHERINO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>21</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52606960858</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KEYLA MIRELLY DA SILVA INÁCIO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>22</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42422072801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EMILY SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>23</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36898114816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUELEN FERNANDA FERREIRA DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>24</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52715224826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RAISSA DE SOUZA BISPO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>25</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31124406840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANE REIS RODRIGUES PIACENTINI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>26</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31216089833</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CHRISTIANE BARBOSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>27</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40967058880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RAFAELA SILVA MATIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>28</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36919618869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIAN LOURENÇO PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>29</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47227557871</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DENISE CRISTINA ALVES DE SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>30</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>14287810805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GISLENE CANDIDA GONÇALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>31</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41448300800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA STEFANY DOS SANTOS GODOY</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>32</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36550989876</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ERIKA DE SOUZA RODRIGUES OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>33</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45405986860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MURILO DE CARVALHO PINTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>34</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>00964269007</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KASANDRA DOS SANTOS DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>35</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28983515805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FLÁVIA MARIANO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>36</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33916532804</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIANE CRISTINE PASSOS FURTADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>37</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27814712831</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIAN DE BARROS SANTOS SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>38</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>88046079391</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FRANC HEIME BEZERRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>39</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44884053800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KARINA CERIMELE DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>40</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>01426121628</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUZAMAR TEOTONIO SALGADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>41</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>12083282809</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GISLEIA REGINA LIMA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>42</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45048066812</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELISA CRISTINA DA SILVEIRA BUENO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>43</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36380802851</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE MACHADO VIEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>44</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27985170871</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIZANDRA SANTOS DAS VIRGENS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>45</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41983493805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FLAVIA MORAIS NUNES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>46</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44903037851</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NUBIA SUELE DOS REIS DE MEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>47</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21671937856</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JAILMA DO NASCIMENTO SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>48</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45061074890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANAINA PEREIRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>49</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32903914850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINA FERNANDES COSTA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>50</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38055995877</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANA APARECIDA MELO ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>51</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41097376800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIELE ROSA ELIAS MARQUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>52</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47553460885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KATHLEEN JULIA POZZI DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>53</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38563440802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANICLECIA BARROS SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>54</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>13227208784</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARCIA CRISTINA MOURA SOUZA ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>55</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42603713809</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOYCE DA SILVA COUTINHO LACERDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>56</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49004180800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRUNA PALOMA DE OLIVEIRA GERALDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>57</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33043069862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JÉSSICA SOARES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>58</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41024741885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DAIANE CRISTINA MOREIRA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>59</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31960117807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JAILDE SANTANA DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>60</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25316945875</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOHNNYZETE DE OLIVEIRA DIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>61</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>00823730514</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELISANGELA SANTOS ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>62</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42913629865</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TAÍS REIS GREGÓRIO SIMÕES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>63</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45104173810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TALITA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>64</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29399486826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CILENE RODRIGUES MENDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>65</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29470025806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÁRCIA CRISTINA SANTOS SOUSA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>66</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21347335862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PRISCILLA FARIAS DE LIMA MARQUETO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>67</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39119107897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUELLEN CRISTINA MAGRI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>68</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33829505884</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALDEVANIA ZULEIDE DE LIMA CORREA BARTOLOMEU</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>69</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15308319898</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIO SEZAR NUNES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>70</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36260668864</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROGÉRIA APARECIDA DA SILVA SANTOS JARDIM</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>71</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36072254861</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCINEIA THAIS DOS SANTOS LOPES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>72</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49061440807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUIS HENRIQUE HERNANDES DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>73</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21720913838</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE LUCIA BORGES DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>74</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35400772862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ISABELA BEZERRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>75</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35591562892</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CARMEM HENRIQUE DOS SANTOS DIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>76</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45389379837</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JENIFER AMARAL GOMES SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>77</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>80563902515</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIED NASCIMENTO DOS SANTOS MARTINS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>78</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15433800857</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA APARECIDA DA SILVA BARBOSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>79</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>2</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37073167858</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BIANCA PAGANO VITICA VENTURI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>1</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31057154873</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABIANA RAMOS SAVANI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>2</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37601073890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ARIAGNES APARECIDA DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>3</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38112421803</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA CAROLINE SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>4</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41888059869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BIANCA ARAGÃO DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>5</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35945942898</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE RIOS DE ARAUJO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>6</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35885515816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LEONARDO SANTOS CALDAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>7</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39536811847</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FLORA BEATRIZ OYAMA DO PATROCINIO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>8</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40932911870</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LETICIA WEBER PIMENTEL</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>9</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28637975810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>WALESKA CARVALHEIRO DEL NERI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>10</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32455648800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RODRIGO MELO DE SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>11</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>03711385230</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EMILY TESCH ROCHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>12</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47024108819</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIELY APARECIDA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>13</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23109978890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GEOVANA RAQUEL TRAVASIO ROQUE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>14</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37145501864</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAMILA FALBO LOPES RAMOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>15</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36022258871</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GISLAINE SILVA CAMARGO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>16</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>50366365894</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ CAROLINE ANDRADE GONZALES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>17</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38223580888</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOSIANE RODRIGUES BORBA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>18</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46836315800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RITA DE CÁSSIA MATHIAS DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>19</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22994725843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GIORGIO BORTOLE SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>20</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>16594333801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANE MELITO BISPO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>21</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44148471840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA GONÇALVES PERES LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>22</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30319449840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUANA PEREIRA MOTT</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>23</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52845262876</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ SANTOS PALOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>24</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32105470840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA PRISCILA NUNES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>25</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17317597899</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DIUMAR FERREIRA BENTES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>26</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>19522933830</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALESSANDRA FREITAS DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>27</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42514741807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINE DE CASTILHO CIRQUEIRA GODOY</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>28</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31612015824</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TATIANE PALOMINO RAMOS BIGAI MIRANDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>29</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42520013826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE VITORIA GOMES DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>30</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41104701880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>WILLIAM VINICIUS DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>31</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39959774805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIRGINIA DOS SANTOS CALADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>32</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25208320886</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CARLA CRISTINA BUENO WILL</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>33</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35683441811</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MAYRA ROCHA ROMÃO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>34</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>13521272885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KAREN CRISTINA SCHUENKER</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>35</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30507475879</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PATRICIA BRAGA DE MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>36</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45101968811</lcl:cpfClassificado>
+        <lcl:nomeClassificado>INGRID HYDALGO ERBERT</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>37</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39560076892</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NATALIA PELIZARI GARCIA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>38</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52631433890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ MARQUES DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>39</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44784876855</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIANA DA SILVA ORTIZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>40</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15216090800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA APARECIDA COSTA DA SILVA ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>41</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42167369808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PÂMELA CENSI CAVALLARI FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>42</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>12310045845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA APARECIDA COSTA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>43</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41843846845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA EDUARDA LISSA NASCIMENTO MIYAZONO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>44</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42414544880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELE MARIA COUTINHO CEZAR MACIEL</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>45</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47900770801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIS REGINA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>46</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>13086941642</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NICOLLY LARA MARINELLI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>47</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39248738877</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA VIVIANE PINHEIRO DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>48</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>07437108607</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JONELSON CHARLOS GONZAGA RIBEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>49</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44832407813</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GIOVANA DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>50</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27557724844</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE DE MIRANDA MENDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>51</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29727409806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MONICA FARIAS MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>52</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42292856808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ISAAC GUBERT</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>53</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>10823293807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GERALDA DA PENHA DE ASSIS PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>54</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15339710807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NAIR DOS SANTOS SENA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>55</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35305306892</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALEXIANA DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>56</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>18864444807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA NASCIMENTO MARQUES LUZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>57</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>10229717861</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÔNICA CRISTINA GARCIA PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>58</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31894971841</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KEILA MIRTES DELFINO DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>59</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49228950862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VITÓRIA ROBERTA PRIANTI GOMES DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>60</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37320473852</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GISELE APARECIDA ALVES DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>61</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28578535804</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MONICA CAETANO PINTO ALEXANDRE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>62</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44396039808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GABRIELA APARECIDA BATISTA DAMASCENO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>63</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>48458944839</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINE DIAS DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>64</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45171528802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIAN DE LIMA VALINHOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>65</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35771896810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABIANA SAYURI MATUOKA RODRIGUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>66</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>04107062643</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KELLY CHAGAS DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>67</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>50039855848</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ PEREIRA MOREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>68</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34168223825</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TATIANE ALVES PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>69</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36926258805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KARINE SCAPUCIN DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>70</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31621438880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ISIS CASTRO FORTUNATO PIRES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>71</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41795561890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ISABELLE CAROLINA ROCHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>72</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17080557895</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FERNANDA DO CARMO PASTORI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>73</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28755015859</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KATIA PEIXOTO PIGOZZO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>74</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52527588832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUIZA SENATORE DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>75</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34792303850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TATIANE GONÇALVES DE CASTRO LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>76</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>09098147674</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ÉRICA DO CARMO DE BRITO ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>77</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45665839884</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TAIS VIANA BERNARDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>78</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42205215850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DAPHINE VICTÓRIA DOS SANTOS DE AZEVEDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>79</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37868908890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HENRIQUE MOTA BOMFIM</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>80</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29459764800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINA MORENO CASTILLO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>81</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>09099858639</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA APARECIDA TOLEDO AUGUSTINHO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>82</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45824502889</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRUNA BERENGUER FABREGA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>83</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35224960860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DÉBORA BARBOSA DOS SANTOS CAMARGO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>84</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39585933802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HELEN DE LIMA FERNANDES ETLINGER</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>85</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49045133806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NATANAEL NEVES DE AGUIAR</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>86</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>11246583860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA RONDINI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>87</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>01568423357</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA DA SILVA MENDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>88</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30877098832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA COSTA MENDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>89</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26349969855</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BETINA LUISA SACCOMANI BARONE MIRANDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>90</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28257198897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA PAULA CURSINO TAKAMORI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>91</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45902706840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SAYHARA FISCHER CAMPOS DE ANDRADE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>92</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>13552328807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROSELI APARECIDA DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>93</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44910567810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIA RAMOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>94</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38076022835</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CLEITON SATURNO DE SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>95</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36544352896</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MILENE RIBEIRO RODRIGUES DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>96</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36808380856</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINE GUILHERMINO FEITOSA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>97</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47559333826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CINTHIA PANCOTTO CARVALHO LUZ GOMES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>98</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15329008808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CLAUDIA SANCHAS JUNQUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>99</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41782319875</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MAYARA COMETTI ANTONIO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>100</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17302824827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÔNICA ALVES DE OLIVEIRA ALIBERTI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>101</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25117869826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MONICA DA SILVA DIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>102</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45382780846</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIANA DE OLIVEIRA GOMES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>103</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47484159832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA EDUARDA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>104</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>51082967890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CYNTHIA DO NASCIMENTO LIMA NUNES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>105</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44796482830</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANIS CAROLINA FORTOLAM DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>106</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33535716802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KÉSIA SILVA PEREIRA PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>107</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>07785027838</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROSIMEIRE DIAS SOARES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>108</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47362919824</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NAYRA FERREIRA DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>109</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45260491823</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ DOS SANTOS CRUZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>110</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30997676892</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIANE APARECIDA DE FÁTIMA OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>111</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>01800994508</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GILVANDIRA GUIMARÃES OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>112</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34885634806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TATIANE DE FRANÇA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>113</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40239866827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELY REGENI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>114</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38021475889</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PATRÍCIA APARECIDA DA ROSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>115</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35669945883</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOYCE DE SOUZA DA SILVA GOMES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>116</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>02262588317</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CICERA ROSILANEA DE OLIVEIRA VIANA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>117</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38214782848</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINNY FERNANDES PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>118</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32342382863</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIAN CRISTINA ALVES ANHOLETO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>119</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>03137191360</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ULISSES BENJAMIM CRUZ NETO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>120</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26157703814</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANAINA DE MOURA NOGUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>121</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44099396886</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LARISSA VICTORIA BARBOSA DO NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>122</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35587710874</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUELLEN SANTOS MACHADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>123</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38595622825</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ PROCÓPIO DA SILVA FAGUNDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>124</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17594644816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA ANTÔNIA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>125</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39231507842</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ÁGATHA DE FREITAS SANDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>126</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41181446899</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DAMARIS MONTEIRO DE FARIA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>127</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23256848818</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NICOLE BARBOSA TARDIOLI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>128</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43077259800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCAS QUIRINO SIMÕES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>129</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>06564638647</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JÉSSICA DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>130</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26446140827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANAÍNA SOUZA E SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>131</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>98409328020</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GRACIELA TONIN</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>132</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36233906822</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SHELMA CARDOSO FERREIRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>133</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29315353897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EDNA APARECIDA LUNA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>134</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46051033840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLAINE SAMPAIO MARCONDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>135</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40190756896</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GABRIELA CRISTINA DE OLIVEIRA MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>136</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46055375893</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUANA OLIVEIRA SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>137</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>09477081469</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDREA CARLA SIQUEIRA ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>138</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33388475806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABRICIO SERAFIM DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>139</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46899004852</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALLAN HERBERT FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>140</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47680923817</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EDUARDA ALVES NOGUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>141</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45071076870</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRENDA CAVALCANTE RAMALHO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>142</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43119338869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GRAZIELE GRATTI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>143</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15536425897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PATRICIA SOUTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>144</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30653747810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÁRCIA FELICIANO DE AMORIM</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>145</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28047279807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GISLENE PEIXOTO GONÇALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>146</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32171324830</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIANE APARECIDA DE MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>147</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25931793844</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROSÂNGELA APARECIDA DE PAULA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>148</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33521436845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELAINE CRISTINA ROMÃO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>149</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34789953882</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KEILA MEDEIROS DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>150</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36052608889</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FABIOLA SOUZA BUENO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>151</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49677911821</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LETÍCIA HELÓRA DO PRADO LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>152</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32730469885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELAINE CRISTINA CORREA DE PROENÇA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>153</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>50157336824</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA LOHANE OLIVEIRA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>154</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47974659807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>REBECA RICCIARDI BOTTURA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>155</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36892991874</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIANA PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>156</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17891011826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CÁSSIA AP DA PAZ SALGADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>157</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>12572629801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KATIA ABE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>158</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39738797888</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GUILHERME HENRIQUE CARDOSO DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>159</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32009376889</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GRACIELIA FERREIRA MINÉ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>160</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22614193844</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NISLEIDE BISPO GIMENEZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>161</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>55123171134</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALEX SERVELHERE DE REZENDE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>162</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27454547818</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SHIRLEI DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>163</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38465912890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE HONÓRIO CRUZ LOURENÇO NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>164</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>09185646890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TERESA LEONEL</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>165</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>11982923776</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA ROSIMEYRE BARRETO DE CARVALHO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>166</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36260813899</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARILIA GUSMÃO SANTANA ANDRADE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>167</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36953389893</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAMILA DE SOUZA PASTORE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>168</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44752775824</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALICE RAFAELE AMORIM DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>169</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21868928802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA MARTINS DE LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>170</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47742689847</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DJULI KRICZVI CUCHINIERK</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>171</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27653764843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA PAULA MARIANO PINTO DA FONSECA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>172</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44509805810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ESTEFANI GRAZIELI DE OLIVEIRA PEIXOTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>173</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34137419850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LORENAY DA SILVA DUARTE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>174</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42873321806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KARINA DE FREITAS SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>175</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34749820873</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDRESSA DANIELLE PINTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>176</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43278322860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LARISSA THAIS PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>177</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17911085803</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE PEREIRA DE QUEIROZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>178</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>48448413865</lcl:cpfClassificado>
+        <lcl:nomeClassificado>STEPHANIE DA SILVA ALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>179</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43050546808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA ALICE SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>180</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>20587890835</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HOFLING CONCEICAO NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>181</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22256412857</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA GALDEANO MERELLO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>182</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37783518850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIANA NEVES TROETSCHEL BORELLI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>183</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41567155820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>WESLEY DE MOURA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>184</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>05225261523</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NÁGELA DE JESUS ALMEIDA SCAPINELI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>185</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31182416837</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VANESSA ROBERTA FARIA JAMELLI CILLO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>186</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42422072801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EMILY SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>187</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29929823859</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RAFAEL PINTO CARREGOZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>188</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25824472858</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KADYNE CARNELOSSO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>189</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36898114816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUELEN FERNANDA FERREIRA DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>190</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21910397822</lcl:cpfClassificado>
+        <lcl:nomeClassificado>WAGNER PEREIRA DA SILVA VIEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>191</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52715224826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RAISSA DE SOUZA BISPO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>192</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28613925847</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANAINA MELLO GUIMARAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>193</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41214376835</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELI APARECIDA RIBEIRO SEPULVEDRA GODOY</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>194</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32371775800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KALLYNE CERIMELE ROTTOLO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>195</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>19071316807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE DE MACEDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>196</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31124406840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANE REIS RODRIGUES PIACENTINI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>197</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44384235895</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRUNO RAMOS DE AZEVEDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>198</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26378198802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA DE GODOY MAYER</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>199</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32256439801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA PAULA BATISTA PENHOLATO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>200</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37345552802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE LUNGA MARQUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>201</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31869370864</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA LAURA ANTONIO CAVALCANTE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>202</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31216089833</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CHRISTIANE BARBOSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>203</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23781042863</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE FERREIRA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>204</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41228140812</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FELIPE RODRIGUES AMORIM</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>205</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34344601874</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JAQUELINE RODRIGUES DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>206</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39738516897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JÉSSICA PEREIRA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>207</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40967058880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RAFAELA SILVA MATIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>208</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44989499867</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ DE OLIVEIRA TEIXEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>209</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25861194874</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PAULA LUCIANA PACHECO PALMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>210</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36919618869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIAN LOURENÇO PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>211</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37599552820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA DE OLIVEIRA TENORIO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>212</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52557917842</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANNA JULIA CIRIACO DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>213</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>08672310845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARCIA CABRAL BLANCO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>214</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26100659816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARCIA REGINA PATANE</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>215</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32855968801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FERNANDA DE MORAES FERREIRA MARIANO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>216</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43220406831</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GUSTAVO JESUS DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>217</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30751502820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA LOURENÇO LIMA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>218</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40212066803</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAROLINA AYUMI GOULART NISHIMAKI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>219</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25845385806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TALITA APARECIDA CAPODEFERRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>220</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47227557871</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DENISE CRISTINA ALVES DE SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>221</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26901312857</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOANA DARC MENDES DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>222</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35696411800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE CAROLINA PIAI ROCATELI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>223</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39078762888</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAMILA LIMA LOPES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>224</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30882765817</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARCIA MARIA MENDES MIYASHITA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>225</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47483264845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VERONICA CAROLINE DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>226</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49067408808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIA BUENO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>227</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39784078848</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JUAN SILVA DE LUNA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>228</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41448300800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA STEFANY DOS SANTOS GODOY</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>229</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36550989876</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ERIKA DE SOUZA RODRIGUES OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>230</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42500467880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE APARECIDA DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>231</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>17566289802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALEXANDRE RIBEIRO DA COSTA BEDIN</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>232</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34125103860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NATASHA CERETTI MARIA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>233</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45405986860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MURILO DE CARVALHO PINTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>234</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>02101622360</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CLEICIANE GOMES DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>235</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>16916900822</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE APARECIDA BERNEGOSSO BITENCOURT</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>236</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>12052911804</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA MADALENA GONÇALVES DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>237</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>10031807879</lcl:cpfClassificado>
+        <lcl:nomeClassificado>RENATA BUCCERONI RABELLO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>238</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22271986800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARTA MARIA FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>239</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21618044800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SAMANTHA GIOVANA LAGO DOMINGUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>240</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39084945832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JESSICA FERNANDES CABRAL BECHARA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>241</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46565032823</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NAILA MARTINS SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>242</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26082346823</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SILVIA MARIA TUCKUMANTEL DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>243</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31076552870</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CARMEM DA CONSOLAÇÃO HERCULANO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>244</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>00964269007</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KASANDRA DOS SANTOS DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>245</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>28983515805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FLÁVIA MARIANO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>246</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22770460862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOICE SILVA DE MEDEIROS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>247</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33916532804</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIANE CRISTINE PASSOS FURTADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>248</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27814712831</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIAN DE BARROS SANTOS SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>249</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>57750313850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>IZABELLA MARIA REZENDE DINIZ</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>250</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44884053800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KARINA CERIMELE DA SILVA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>251</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47947894833</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VITÓRIA ARRAIS PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>252</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>14842206845</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PRISCILLA OLIVEIRA DE LUNA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>253</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25387734826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANE SANTOS DE BRITES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>254</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35543305826</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIANNE DA SILVEIRA LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>255</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35374698885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NAYARA PEREIRA MELO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>256</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37077720802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA LUIZA BARCA MARTIN</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>257</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>01426121628</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUZAMAR TEOTONIO SALGADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>258</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41469706873</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GRAZIELA APARECIDA DE MORAES OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>259</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42020206854</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CLAUDIA MARA VENCESLAU CASSIMIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>260</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49208423840</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GABRIEL FERNANDO NISHIGUTI FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>261</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>51578467896</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LETÍCIA PRIETO DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>262</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>37589561886</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA CAROLINA SOUZA SANADA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>263</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>08269717843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROSANA BENETTI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>264</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41700273884</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EDUARDO HOLANDA DA SILVA NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>265</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41388594897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>IAGO GABRIEL SANTOS GUEDES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>266</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36403828894</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KARINA SILVA SAKUYAMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>267</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>35400211836</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRUNA ANGELICA DE OLIVEIRA LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>268</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>30925582867</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA DANTAS RIBEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>269</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40827792808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELLEN CAROLINE TRINQUINATO MALVERA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>270</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32772134806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>THIAGO ZANARDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>271</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45048066812</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELISA CRISTINA DA SILVEIRA BUENO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>272</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>10894383620</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ BORGES DE SOUZA E SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>273</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22544251883</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA ZENOBES DA SILVA OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>274</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38311250820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SARA APARECIDA ALVES OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>275</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>12749507839</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA MARIA CARDOSO DE MORAES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>276</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36380802851</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALINE MACHADO VIEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>277</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40168223864</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BRUNA MICHELE DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>278</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33216988899</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELAINE APARECIDA SANTOS BACHEGA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>279</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27985170871</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIZANDRA SANTOS DAS VIRGENS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>280</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43068652820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MICHELLE DIONISIO SIMÕES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>281</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41983493805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>FLAVIA MORAIS NUNES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>282</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44903037851</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NUBIA SUELE DOS REIS DE MEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>283</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>48115618802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA PATRICIO FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>284</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42254690850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HILQUIAS ALMEIDA SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>285</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>00580342697</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PAULA CRISTINA ROCHA FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>286</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27225311867</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ROSELI APARECIDA CAMARGO SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>287</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33951045833</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PRISCILA MAFRA DE SOUSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>288</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41782029877</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MAYARA PETRILLO CAPODEFERRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>289</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41519915810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>GUILHERME RIBEIRO DE LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>290</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36992830899</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MILENA DA SILVA BUENO CARDOSO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>291</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23567955888</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MIRELA MAIARA MAZIERO SALLES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>292</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46921723801</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CAMILA OLIVEIRA DA SILVA RODRIGUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>293</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29855606833</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIANE CRISTINA BARBOSA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>294</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27257192839</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SERGIO AUGUSTO GEREMIAS MARQUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>295</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41097376800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIELE ROSA ELIAS MARQUES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>296</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>24915449890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LILIANE NELISSA GALINDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>297</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>26130877811</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA DO NASCIMENTO MARIA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>298</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25391145805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ERICA ISHIMARU</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>299</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>82266859315</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EDNA OLIVEIRA DE ARAÚJO SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>300</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25459431859</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIETE APARECIDA DIAS OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>301</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34161549830</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SORAYA FERREIRA PEREIRA DO NASCIMENTO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>302</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33249538809</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ISABEL CALABREZ MARINO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>303</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>24709020884</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CRISTIANE DE SOUZA SANTOS MENDONCA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>304</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>04534222688</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALETÉIA CARLA DE ANDRADE PARDINI</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>305</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45914102855</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NICOLY GONÇALVES FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>306</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39893409802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LAÍS DE SENA ROSICA BUITRAGO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>307</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47553460885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>KATHLEEN JULIA POZZI DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>308</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40256427860</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MÁRCIA LUANA DE SOUZA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>309</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38563440802</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JANICLECIA BARROS SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>310</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25536035843</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NADIA SIDANI ALVES DAS NEVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>311</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43231093856</lcl:cpfClassificado>
+        <lcl:nomeClassificado>TAMIRES JERONYMO BERALDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>312</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>06005587625</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDRÉIA GONÇALVES VAZ DE MENEZES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>313</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46025068879</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CARINA CLEMENTINA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>314</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>23231487889</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VANESSA RODRIGUES PROVASI PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>315</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42601260831</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JÉSSICA LIMA DE MORAIS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>316</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33254488873</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MICHELE LOPES PADILHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>317</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42603713809</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOYCE DA SILVA COUTINHO LACERDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>318</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39737164806</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ARIENE TAIZA BARBOSA RANGEL DE CAMARGO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>319</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>34323628897</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA PINHEIRO DA R</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>320</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>15425397810</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA ANGELICA BARBOSA TORRES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>321</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>22870444850</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA CAROLINA BALDO DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>322</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21439262861</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SHIRLEI PEREIRA RAMOS PRADO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>323</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32211424805</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VANESSA APARECIDA MORAIS RAMOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>324</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36616847870</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BIANCA DANIEL DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>325</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32064688846</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SARA BARROS NOGUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>326</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41024741885</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DAIANE CRISTINA MOREIRA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>327</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31960117807</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JAILDE SANTANA DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>328</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>43754815873</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANA VITORIA ANACLETO GARFUNKEL CUNHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>329</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>13405759730</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JULIA DE OLIVEIRA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>330</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>25316945875</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JOHNNYZETE DE OLIVEIRA DIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>331</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33162253829</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NATALI ALVES CARDOSO CAMARGO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>332</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>52669364870</lcl:cpfClassificado>
+        <lcl:nomeClassificado>EDUARDA DANTAS FELGUEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>333</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21326357816</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ERUZA JAQUETTI POLAK</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>334</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38699017804</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DÉBORA FERNANDA GOMES DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>335</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>32558178890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HEIDI FREIRE GOMES BINHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>336</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44758406863</lcl:cpfClassificado>
+        <lcl:nomeClassificado>IRIS SOUZA GARCIA BANHOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>337</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>08621920808</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SIMONE PERUGINI FERREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>338</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>11103446606</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ANDRÉIA XAVIER LIMA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>339</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44969208832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>MARIA FERNANDA DE SOUZA PERREGIL</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>340</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44030833829</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LETICIA GARCIA MATTES DE ALMEIDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>341</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46811525878</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ COSTA BLANCO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>342</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47802566827</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ADRIANA DANIELLE CONCEIÇÃO CUNHA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>343</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36841124880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>CLEUDIA MARTINS PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>344</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>40785774823</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA APARECIDA DE MACEDO CANDIDO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>345</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>39235213835</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ PEDROSO VIERA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>346</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>29350414880</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VIVIANE GONCALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>347</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>21347335862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>PRISCILLA FARIAS DE LIMA MARQUETO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>348</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>61992607249</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ELIANE PEREIRA DO NASCIMENTO MADUREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>349</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>42176338820</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BEATRIZ CONSTANTINO DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>350</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>27781785894</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUCIANA MOREIRA SENATORE DE OLIVEIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>351</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33829505884</lcl:cpfClassificado>
+        <lcl:nomeClassificado>ALDEVANIA ZULEIDE DE LIMA CORREA BARTOLOMEU</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>352</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>31229545832</lcl:cpfClassificado>
+        <lcl:nomeClassificado>SUELEN LEITE DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>353</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>33246367876</lcl:cpfClassificado>
+        <lcl:nomeClassificado>NILVA PEREIRA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>354</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>48429887890</lcl:cpfClassificado>
+        <lcl:nomeClassificado>JESSICA TALITA DA SILVA LACERDA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>355</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>45307166869</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LETÍCIA LIMA DA SILVA JESUS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>356</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>49459131883</lcl:cpfClassificado>
+        <lcl:nomeClassificado>HELOISA FERNANDA DA SILVA PINHEIRO</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>357</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>47645899824</lcl:cpfClassificado>
+        <lcl:nomeClassificado>THALIA PEREIRA DOS SANTOS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>358</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>14386527800</lcl:cpfClassificado>
+        <lcl:nomeClassificado>VERA LUCIA DE LIMA DOS REIS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>359</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>44300095892</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LIANDRA MARY BUENO MATIAS</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>360</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>46596487881</lcl:cpfClassificado>
+        <lcl:nomeClassificado>AMANDA CECÍLIA GÊNOVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>361</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>36051879862</lcl:cpfClassificado>
+        <lcl:nomeClassificado>LUANA APARECIDA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>362</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>38916791812</lcl:cpfClassificado>
+        <lcl:nomeClassificado>DANIELA DE OLIVEIRA SCHIEVENIN GONÇALVES</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>363</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+      <lcl:Classificado>
+        <lcl:cpfClassificado>41835402836</lcl:cpfClassificado>
+        <lcl:nomeClassificado>BARBARA CRISTIAN SOUZA DA SILVA</lcl:nomeClassificado>
+        <lcl:ordemClassificacao>364</lcl:ordemClassificacao>
+        <lcl:codigoTipoGrupoEspecial>0</lcl:codigoTipoGrupoEspecial>
+      </lcl:Classificado>
+    </lcl:Classificados>
+  </cpe:Classificacao>
+</cpe:ConcursoPublicoEfetivo>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xs:schema 
+	xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	targetNamespace="http://www.tce.sp.gov.br/audesp/xml/concursopublicoefetivo"
+	xmlns:cpe="http://www.tce.sp.gov.br/audesp/xml/concursopublicoefetivo"
+	xmlns:lcl="http://www.tce.sp.gov.br/audesp/xml/listaclassificacao"
+	xmlns:pro="http://www.tce.sp.gov.br/audesp/xml/prazoprorrogacao"
+	xmlns:gen="http://www.tce.sp.gov.br/audesp/xml/generico"
+	xmlns:ap="http://www.tce.sp.gov.br/audesp/xml/atospessoal"
+	attributeFormDefault="unqualified"
+	elementFormDefault="qualified"
+	version="1.0" 
+    xml:lang="pt-BR">
+
+	<xs:import namespace="http://www.tce.sp.gov.br/audesp/xml/generico" schemaLocation="../generico/AUDESP_TIPOSGENERICOS_2026_A.XSD"/>
+	<xs:import namespace="http://www.tce.sp.gov.br/audesp/xml/atospessoal" schemaLocation="../generico/AUDESP_TIPOSGENERICOS_ATOSPESSOAL_2026_A.XSD"/>
+	<xs:import namespace="http://www.tce.sp.gov.br/audesp/xml/listaclassificacao" schemaLocation="AUDESP_LISTA_CLASSIFICACAO_2026_A.XSD"/>
+	<xs:import namespace="http://www.tce.sp.gov.br/audesp/xml/prazoprorrogacao" schemaLocation="AUDESP_PRAZO_PRORROGACAO_2026_A.XSD"/>
+
+	<xs:annotation>
+        <xs:documentation>
+            <Data>2025-12-23</Data>
+            <VersaoRevisaoAnterior/>
+            <VersaoRevisaoNova>2026_A</VersaoRevisaoNova>
+            <Descricao>XSD de Concurso Público Efetivo</Descricao>
+            <Justificativa>Modelo para 2026</Justificativa>
+            <Autor>Paulo A. Veronez Jr.</Autor>
+        </xs:documentation>
+    </xs:annotation>
+	
+	<xs:complexType name="DadosConcursoPublicoEfetivo_t"> 
+		<xs:sequence>
+			<xs:element name="pctVagasEspeciaisAfro"		type="gen:Percentual_t"			minOccurs="1" maxOccurs="1"/>
+			<xs:element name="pctVagasEspeciaisDef"		    type="gen:Percentual_t"			minOccurs="1" maxOccurs="1"/>					
+			<xs:element name="codigoFatorArredondamento"	type="ap:FatorArredondamento_t"	minOccurs="1" maxOccurs="1"/>
+			<xs:element name="prazoValidadeInicial"			type="ap:Prazo_t"			minOccurs="1" maxOccurs="1"/>
+			<xs:element name="prazoPrevistoProrrogacao"		type="ap:Prazo_t"			minOccurs="0" maxOccurs="1"/>
+			<xs:choice minOccurs="0" maxOccurs="1" >
+				<xs:element name="edital" minOccurs="1" maxOccurs="1">
+					<xs:complexType >
+						<xs:sequence>
+							<xs:element name="dataPublicacaoEdital"		type="gen:DataValida_t"		minOccurs="1" maxOccurs="1"/>
+							<xs:element name="meioPublicacaoEdital"		type="gen:StringNaoVazia255_t"		minOccurs="1" maxOccurs="1"/>
+                        </xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="ListaCargos_t">
+		<xs:sequence>
+			<xs:element name="Cargo"		minOccurs="1" maxOccurs="unbounded">
+				<xs:complexType>
+					<xs:sequence>
+						<xs:element name="CargoEdital"		        type="ap:CargoFuncaoEdital_t"		minOccurs="1" maxOccurs="1" />
+			            <xs:element name="permiteAtribPontoTitulo"	type="ap:PermiteAtribPontoTitulo_t"	minOccurs="1" maxOccurs="1" />
+			            <xs:element name="numVagasCargoFuncao"		type="gen:InteiroPositivo_t"		minOccurs="1" maxOccurs="1"/>
+					</xs:sequence>               
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="Classificacao_t">
+		<xs:sequence>
+			<xs:element name="DadosClassificacao" type="lcl:DadosClassificacao_t"  	minOccurs="1" maxOccurs="1"/>
+			<xs:element name="Classificados"      type="lcl:Classificados_t"  		minOccurs="1" maxOccurs="1"/>				
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="ConcursoPublicoEfetivo_t">
+        <xs:sequence>
+            <xs:element name="Descritor"		                     type="gen:Descritor_t"						minOccurs="1" maxOccurs="1"/>
+            <xs:element name="IdentificacaoConcursoPublicoEfetivo"   type="ap:IdentificacaoProcessoSelecao_t"	minOccurs="1" maxOccurs="1"/>
+			<xs:element name="DadosConcursoPublicoEfetivo"		     type="cpe:DadosConcursoPublicoEfetivo_t"	minOccurs="1" maxOccurs="1"/>
+			<xs:element name="ListaCargos"		                     type="cpe:ListaCargos_t"					minOccurs="1" maxOccurs="1"/>
+			<xs:element name="Classificacao"		                 type="cpe:Classificacao_t"					minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="PrazoProrrogacao"		                 type="pro:DadosPrazoProrrogacao_t"			minOccurs="0" maxOccurs="1"/>
+        </xs:sequence>               
+    </xs:complexType>
+
+    <!-- root -->
+    <xs:element name="ConcursoPublicoEfetivo" type="cpe:ConcursoPublicoEfetivo_t" />
+				
+</xs:schema>
